@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://arpitmalode.github.io/StillPoint/StillPoint-v1.3.apk"><b>⬇ Download StillPoint</b></a>
+  <a href="https://github.com/arpitmalode/StillPoint#install"><b>⬇ Download StillPoint</b></a>
   &nbsp;·&nbsp; Android 8.0+
 </p>
 
@@ -55,7 +55,7 @@ Most focus apps either do too little (a timer you ignore) or want too much (an a
 
 ## Install
 
-1. **Download** the [latest APK](https://arpitmalode.github.io/StillPoint/StillPoint-v1.3.apk) on your phone and open it. Allow "Install unknown apps" when asked.
+1. **Download** the newest `StillPoint-….apk` from the file list at the top of this page (tap it → **Download raw file**) on your phone and open it. Allow "Install unknown apps" when asked.
 2. **Turn on the blocker:** open StillPoint → tap the red banner → *Accessibility* → *StillPoint blocker* → **On**.
    > Switch greyed out? Go to *Settings → Apps → StillPoint → ⋮ → Allow restricted settings*, then try again.
 3. **Optional:** in ⚙ Settings → Permissions, turn on **Usage access** (for limits and stats) and **Notifications** (for the timer).
