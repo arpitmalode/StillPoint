@@ -10,15 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="https://arpitmalode.github.io/StillPoint/StillPoint-v1.3.apk"><b>⬇ Download StillPoint v1.3</b></a>
-  &nbsp;·&nbsp; Android 8.0+ &nbsp;·&nbsp; 214 KB
+  <a href="https://arpitmalode.github.io/StillPoint/StillPoint-v1.3.apk"><b>⬇ Download StillPoint</b></a>
+  &nbsp;·&nbsp; Android 8.0+
 </p>
 
 ---
 
 ## Why StillPoint?
 
-Most focus apps either do too little (a timer you ignore) or want too much (an account, a subscription, your data). StillPoint gives you a timer that actually blocks things, a habit tracker that doesn't guilt-trip you, and widgets that keep both on your home screen, in a 214 KB app.
+Most focus apps either do too little (a timer you ignore) or want too much (an account, a subscription, your data). StillPoint gives you a timer that actually blocks things, a habit tracker that doesn't guilt-trip you, and widgets that keep both on your home screen.
 
 ## Features
 
@@ -60,7 +60,7 @@ Most focus apps either do too little (a timer you ignore) or want too much (an a
    > Switch greyed out? Go to *Settings → Apps → StillPoint → ⋮ → Allow restricted settings*, then try again.
 3. **Optional:** in ⚙ Settings → Permissions, turn on **Usage access** (for limits and stats) and **Notifications** (for the timer).
 
-> **Play Protect blocked the install?** In some regions, Google blocks sideloaded apps that use Accessibility. Install from a computer instead: enable USB debugging, then run `adb install StillPoint-v1.3.apk`.
+> **Play Protect blocked the install?** In some regions, Google blocks sideloaded apps that use Accessibility. Install from a computer instead: enable USB debugging, then run `adb install` with the downloaded APK.
 
 ## Updates
 
