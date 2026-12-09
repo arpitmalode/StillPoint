@@ -1,6 +1,6 @@
 # StillPoint
 
-Focus timer, app / Reels / Shorts / website blocker, habit tracker and widgets for Android 8.0+.
+Focus timer, app / Reels / Shorts / website blocker and habit tracker for Android 8.0+.
 All data stays on the phone.
 
 ## Install (first time only)
